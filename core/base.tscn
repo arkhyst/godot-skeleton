@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://bntm3gnpdnr5p"]
+
+[ext_resource type="Script" uid="uid://d3jgqug72kgpk" path="res://core/kernel.gd" id="1_mca6v"]
+[ext_resource type="PackedScene" uid="uid://3wjfy7v547ct" path="res://core/canvas.tscn" id="1_nhnyb"]
+[ext_resource type="Environment" uid="uid://n6b0exkon7u" path="res://core/environment.tres" id="3_6k26n"]
+
+[node name="Base" type="Node2D"]
+script = ExtResource("1_mca6v")
+
+[node name="CanvasLayer" parent="." instance=ExtResource("1_nhnyb")]
+
+[node name="GlobalShadow" type="CanvasModulate" parent="."]
+
+[node name="GlobalLight" type="DirectionalLight2D" parent="."]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = ExtResource("3_6k26n")
+
+[node name="Scene" type="Node2D" parent="."]
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="Music" type="AudioStreamPlayer" parent="Sounds"]
+bus = &"Music"
+
+[node name="Ambience" type="AudioStreamPlayer" parent="Sounds"]
+bus = &"Ambience"

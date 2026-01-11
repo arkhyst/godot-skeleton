@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://b83hb27t67nd3"]
+
+[node name="EnemyNode" type="Node2D"]

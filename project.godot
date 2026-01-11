@@ -1,0 +1,62 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Amazing Game"
+config/version="0.0.1"
+run/main_scene="uid://bntm3gnpdnr5p"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="studio-name/game-name"
+config/features=PackedStringArray("4.5", "Forward Plus")
+boot_splash/bg_color=Color(0.029506553, 0.029506562, 0.029506536, 1)
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://coptdo466cw4y"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/scale_mode="integer"
+
+[file_customization]
+
+folder_colors={
+"res://_debug/": "gray",
+"res://_dist/": "gray",
+"res://_docs/": "gray",
+"res://addons/": "gray",
+"res://assets/": "yellow",
+"res://core/": "red",
+"res://internals/": "orange",
+"res://nodes/": "green",
+"res://resources/": "blue"
+}
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/lang/globals.en.translation", "res://assets/lang/globals.es.translation")
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+
+[steam]
+
+multiplayer_peer/max_channels=4
+initialization/app_id=0
+initialization/initialize_on_startup=false
+initialization/embed_callbacks=false

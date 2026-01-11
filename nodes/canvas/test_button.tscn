@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://ik7jbwbu5dkq"]
+
+[ext_resource type="Theme" uid="uid://dt4kov61rtx1j" path="res://assets/canvas/main_theme.tres" id="1_e04vo"]
+[ext_resource type="Script" uid="uid://blpp3d06o60j" path="res://nodes/packages/v2/button_v2.gd" id="1_x60m3"]
+
+[node name="TestButton" type="Button"]
+anchors_preset = -1
+anchor_right = 0.12100001
+anchor_bottom = 0.065000005
+offset_right = -0.39201355
+offset_bottom = -0.12000275
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_e04vo")
+text = "Click me!"
+script = ExtResource("1_x60m3")
+func_name = "test"
+btn_as_arg = true
+func_args = ["This is a test"]
+metadata/_custom_type_script = "uid://blpp3d06o60j"

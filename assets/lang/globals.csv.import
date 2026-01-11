@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dpirt24lfmbj4"
+
+[deps]
+
+files=["res://assets/lang/globals.es.translation", "res://assets/lang/globals.en.translation"]
+
+source_file="res://assets/lang/globals.csv"
+dest_files=["res://assets/lang/globals.es.translation", "res://assets/lang/globals.en.translation"]
+
+[params]
+
+compress=true
+delimiter=0

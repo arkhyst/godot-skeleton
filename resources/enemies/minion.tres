@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyTemplate" load_steps=2 format=3 uid="uid://dqy6dpeuq6pbe"]
+
+[ext_resource type="Script" uid="uid://b4g5rm6ib1kqn" path="res://resources/_templates/enemy_template.gd" id="1_kll86"]
+
+[resource]
+script = ExtResource("1_kll86")
+type = 1
+base_health = 2
+metadata/_custom_type_script = "uid://b4g5rm6ib1kqn"
